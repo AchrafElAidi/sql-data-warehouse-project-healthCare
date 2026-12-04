@@ -1,0 +1,8 @@
+insurer_code,insurer_name,coverage_rate
+ CNSS  ,Caisse Nationale de Securite Sociale,"0,7"
+CNOPS,CNOPS,70%
+AXA,AXA Assurance Maroc,70
+SAHAM,Saham Assurance,0.70
+WAFA,WAFA ASSURANCE,70%
+NONE,Self pay,0
+CNSS,CNSS ,0.70
