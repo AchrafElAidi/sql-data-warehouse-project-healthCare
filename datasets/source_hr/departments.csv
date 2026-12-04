@@ -1,0 +1,11 @@
+dept_id,dept_name,location
+1,Cardiology,Building A
+2,Pediatrics,Building B
+3,dermatology,Building A
+4,Orthopedics,Main
+5,GENERAL MEDICINE,A
+6, Radiology  ,Building A
+7,neurology,Main
+8,Emergency,Main
+3,Dermatology ,Building B
+9,,Building A
